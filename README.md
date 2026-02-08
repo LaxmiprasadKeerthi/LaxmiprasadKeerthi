@@ -1,5 +1,23 @@
 # 💫 About Me:
-Hey there! 👋<br>I’m Laxmiprasad Keerthi, a tech enthusiast who loves coding, logic, and developing meaningful projects 💻✨<br>From writing clean code to solving aptitude-style problems, I enjoy sharpening both my technical and analytical skills.<br><br>🌱 Currently learning & growing<br>🤝 Open to collaboration<br>🔥 Driven by curiosity and consistency
+👋 Hey there!
+
+I’m Laxmiprasad Keerthi, a tech enthusiast who loves coding, logic, and developing meaningful projects 💻✨
+From writing clean code to solving aptitude-style problems, I enjoy sharpening both my technical and analytical skills.
+
+🚀 What I Build & Explore:
+I actively create projects that put my skills to work and help me learn by doing.
+
+📁 Featured Projects
+
+💡 Give‑NGrub — Food Donation Platform
+
+A community-oriented web app focused on facilitating donations (like food, clothes, etc.) and connecting donors with those in need. Includes user registration, donation management interfaces, and a responsive design using HTML/CSS front-ends.
+
+📊 Work‑Flow — Kanban Task Manager
+
+A modern task & workflow manager built as a Kanban board.
+👉 Built with React, Vite, Tailwind CSS & Supabase
+👉 Features role-based dashboards, task columns (To-Do → In Progress → Done), secure authentication, and a smooth UI for teams.
 
 
 ## 🌐 Socials:
